@@ -6,6 +6,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 1
+    # The production server and offline build consume the v1 dist layout.
+    ignore:
+      - dependency-name: "@cloudflare/vite-plugin"
+        update-types: ["version-update:semver-major"]
     # Resolve the whole web dependency graph in one PR and lockfile. React,
     # React DOM, the server renderer, and their types must update together;
     # other framework/build-tool peer dependencies can cross this boundary too.
