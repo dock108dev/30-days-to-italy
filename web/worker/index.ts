@@ -28,7 +28,6 @@ const CONTENT_SECURITY_POLICY = [
 
 const PERMISSIONS_POLICY = [
   "accelerometer=()",
-  "browsing-topics=()",
   "camera=()",
   "geolocation=()",
   "gyroscope=()",
